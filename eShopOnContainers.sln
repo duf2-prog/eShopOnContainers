@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{F38E5D8E-FBE6-4E09-8D3E-0423699077E2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{83F3173E-81BC-4EB2-A7C3-0E2B71DF18F3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{EBB21035-BEE3-4C2C-9739-4802C8484096}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalog.API", "src\Services\Catalog.API\Catalog.API.csproj", "{84765471-916B-43B8-A152-B822F86877E2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{84765471-916B-43B8-A152-B822F86877E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84765471-916B-43B8-A152-B822F86877E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84765471-916B-43B8-A152-B822F86877E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84765471-916B-43B8-A152-B822F86877E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{83F3173E-81BC-4EB2-A7C3-0E2B71DF18F3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{EBB21035-BEE3-4C2C-9739-4802C8484096} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{84765471-916B-43B8-A152-B822F86877E2} = {EBB21035-BEE3-4C2C-9739-4802C8484096}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE8EFEF4-D49D-44A4-868E-78748A6701F5}
+	EndGlobalSection
+EndGlobal
